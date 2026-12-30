@@ -1,97 +1,219 @@
-# 👋 Assalamualaikum! I'm Mojeeburahman Rahmani
+#  Asalamualikum (Hi)👋, I'm Mojeeburahman Rahmani
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=850&lines=Full-Stack+Software+Engineer;Founder+%26+Lead+Engineer+at+Sultani;Web+Application+%26+API+Developer;Database+%26+System+Engineer;Building+Modern+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=0E75B6\&center=true\&vCenter=true\&width=850\&lines=Full-Stack+Software+Engineer;Founder+%26+Lead+Engineer+at+Sultani;Web+Application+%26+API+Developer;Database+%26+System+Engineer;Building+Modern+Digital+Solutions)" alt="Typing Animation"/> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=850&lines=Full-Stack+Software+Engineer;Founder+%26+Lead+Engineer+at+Sultani;Web+Application+%26+API+Developer;Database+%26+System+Engineer;Building+Modern+Digital+Solutions" alt="Typing Animation" />
+</p>
 
-\<p align="center">   \<strong>Founder & Lead Software Engineer\</strong>\<br/>   \<strong>Sultani Software Development & IT Solutions\</strong>\<br/>   Building secure, scalable, and innovative software solutions. \</p>
+<h3 align="center">Founder @ Sultani Software Development & IT Solutions</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/mojeeburahman-rahmani-792030429/](https://www.linkedin.com/in/mojeeburahman-rahmani-792030429/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/mojeeburahmanwardak-beep](https://github.com/mojeeburahmanwardak-beep)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:mojeeburahman.wardak\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.sultanitechsolutions.com/](https://www.sultanitechsolutions.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Company-Website-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Company-Website-0E75B6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Company Website"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <strong>Turning Ideas into Digital Solutions.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=mojeeburahmanwardak-beep&label=PROFILE+VIEWS&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=mojeeburahmanwardak-beep\&label=PROFILE+VIEWS\&color=0e75b6\&style=flat-square)" alt="Profile Views"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/mojeeburahmanwardak-beep?label=Followers&style=flat-square&color=blue](https://img.shields.io/github/followers/mojeeburahmanwardak-beep?label=Followers\&style=flat-square\&color=blue)" alt="GitHub Followers"/>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mojeeburahman-rahmani-792030429/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/mojeeburahmanwardak-beep">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="mailto:mojeeburahman.wardak@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email" />
+  </a>
+  <a href="https://www.sultanitechsolutions.com/">
+    <img src="https://img.shields.io/badge/Company-Website-0E75B6?style=for-the-badge&logo=googlechrome" alt="Company Website" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mojeeburahmanwardak-beep&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/mojeeburahmanwardak-beep?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" />
+</p>
 
 ---
 
-## 💻 About Me
+## 👨‍💻 About Me
 
-I am a **Full-Stack Software Engineer, System Developer, and Technology Entrepreneur** with over five years of professional experience in software development, database engineering, information systems, and digital solutions.
+I am a Full-Stack Software Engineer and Information Systems professional with more than 5 years of experience in software development, database management, data analysis, and information systems.
 
-I specialize in designing and developing modern web applications, enterprise management systems, RESTful APIs, database-driven platforms, and secure software solutions.
+I enjoy building useful, secure, and user-friendly applications. My work focuses on developing web applications, backend systems, REST APIs, database solutions, and information management systems.
 
-As the **Founder & Lead Software Engineer of Sultani Software Development & IT Solutions**, I focus on building practical, reliable, scalable, and user-friendly technology products that help businesses and organizations improve their operations through digital transformation.
+I am also the founder of **Sultani Software Development & IT Solutions**, where I work on providing modern software and IT solutions.
 
-- 🌐 Full-Stack Web Application Development
-- ⚙️ Backend Engineering & RESTful API Development
-- 🗄️ Database Design, Development & Administration
-- 🏢 Enterprise Software & Management Systems
-- 🔐 Application Security & Authentication Systems
-- 📊 Business Intelligence & Data Visualization
-- ☁️ Linux Server Administration & Deployment
-- 🤖 AI, Machine Learning & NLP Applications
+- 💻 Full-Stack Web Application Development
+- ⚙️ Backend Development and REST API Design
+- 🗄️ Database Design and Management
+- 🔐 Application Security and Authentication
+- 📊 Data Analysis and Business Intelligence
+- 🌐 Information Management Systems
+- 🚀 Software Architecture and Application Deployment
+- 🤖 Artificial Intelligence and Natural Language Processing
 
 ---
 
 ## 🏢 Sultani Software Development & IT Solutions
 
-\<p align="center">
-&#x20; \<strong>Turning Ideas into Digital Solutions.\</strong>
-&#x20; \<br/>
-&#x20; \<a href="[https://www.sultanitechsolutions.com/](https://www.sultanitechsolutions.com/)">www\.sultanitechsolutions.com\</a>
-\</p>
+<p align="center">
+  <strong>Turning Ideas into Digital Solutions.</strong>
+</p>
 
-Sultani Software Development & IT Solutions is a technology-focused company founded to deliver modern software engineering services, digital products, and customized IT solutions.
-
-Our mission is to transform business ideas and operational challenges into reliable, secure, and scalable digital solutions.
+**Sultani Software Development & IT Solutions** focuses on building modern software applications and providing practical IT solutions for businesses, organizations, and individuals.
 
 ### Our Services
 
-| Service                 | Solutions                                                        |
-| ----------------------- | ---------------------------------------------------------------- |
-| 🌐 Web Development      | Professional websites, responsive web applications and portals   |
-| ⚙️ Software Development | Custom software and enterprise management systems                |
-| 🔗 API Development      | RESTful APIs, web services and system integrations               |
-| 🗄️ Database Solutions  | Database architecture, optimization and administration           |
-| 📊 BI & Analytics       | Business intelligence, reporting and dashboards                  |
-| 🔐 Application Security | Authentication, authorization and secure application development |
-| ☁️ IT Solutions         | Server configuration, deployment and technical consultancy       |
-| 🤖 AI Solutions         | Intelligent applications, machine learning and NLP               |
+| Service | Description |
+|---|---|
+| Web Development | Responsive and modern websites and web applications |
+| Custom Software | Software solutions designed for business needs |
+| API Development | REST APIs and system integrations |
+| Database Solutions | Database design, development, and management |
+| IT Solutions | Technical support and information systems |
+| Dashboard Development | Data dashboards, reporting, and visualization |
+| System Development | Information and management systems |
+| Application Security | Secure authentication and access control |
 
-**Company Founder:** Mojeeburahman Rahmani
-**Location:** Kabul, Afghanistan
-**Website:** [https://www.sultanitechsolutions.com/](https://www.sultanitechsolutions.com/)
-**Email:** [mojeeburahman.wardak@gmail.com](mailto\:mojeeburahman.wardak@gmail.com)
+### Contact Our Company
+
+If you need software development, IT services, or a custom digital solution, feel free to contact us. We would be happy to discuss your ideas and help you find the right solution.
+
+- 🌐 **Website:** https://www.sultanitechsolutions.com/
+- 📧 **Email:** mojeeburahman.wardak@gmail.com
+- 📞 **Phone:** 0772817933 | 0787880294
+- 📍 **Location:** Kabul, Afghanistan
+- 👨‍💼 **Founder:** Mojeeburahman Rahmani
+
+---
+
+## 🛠️ Technology Stack & Engineering Skills
+
+| Category | Technologies & Skills |
+|---|---|
+| Frontend Development | HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS |
+| Backend Development | PHP, Laravel, Python, Flask |
+| Database Engineering | MySQL, PostgreSQL, Microsoft SQL Server, SQLite |
+| API Development | RESTful APIs, JSON, JWT, Web Services, API Integration |
+| Application Security | Authentication, Authorization, RBAC, Password Hashing, SQL Injection Prevention, XSS, CSRF |
+| Development Tools | VS Code, Postman, Git, GitHub |
+| Operating Systems & Servers | Linux, Apache, Nginx, Bash |
+| DevOps & Deployment | Docker Fundamentals, Application Deployment, Server Configuration |
+| Data Analysis & BI | Power BI, Power Query, Tableau, R |
+| Data Collection & GIS | KoBoToolbox, ODK, DHIS2, QGIS |
+| AI & Machine Learning | Python, PyTorch, CRF, BiLSTM-CRF, Natural Language Processing (NLP) |
+| Software Engineering | OOP, MVC Architecture, Database Design, System Analysis, Software Architecture |
+
+---
+
+## 🚀 Featured Software Projects
+
+### 1. InfoSphere – All-in-One Information Dashboard
+
+An information dashboard designed to bring different useful services and information together in one place.
+
+- Flask backend development
+- HTML, CSS, and JavaScript frontend
+- Weather information integration
+- Currency, gold, and oil price information
+- Maps and translation services
+- API integration and data presentation
+
+### 2. Student Management API
+
+A backend API project for managing student information and academic records.
+
+- Python and Flask
+- MySQL database
+- RESTful API development
+- JWT authentication
+- Secure access management
+- Database operations and validation
+
+### 3. Pashto Named Entity Recognition
+
+An academic research project focused on identifying named entities in Pashto text using machine learning and deep learning techniques.
+
+- Conditional Random Fields (CRF)
+- BiLSTM-CRF
+- BiLSTM-CNN
+- BiLSTM-CNN-CRF
+- Python and PyTorch
+- Natural Language Processing
+
+### 4. Enterprise Information Management Systems
+
+Development and management of information systems for organizing, processing, and reporting organizational data.
+
+- Database management
+- Data processing and validation
+- Information management
+- Reporting and dashboards
+- System analysis and development
+
+---
+
+## 💡 Software Engineering Interests
+
+- Full-Stack Software Development
+- Modern Web Application Architecture
+- Secure API Development
+- Database Optimization
+- Cloud and Server Technologies
+- Business Intelligence and Data Visualization
+- Artificial Intelligence and Machine Learning
+- Natural Language Processing
+- Open-Source Software Development
 
 ---
 
 ## 🎓 Education
 
-**Master of Computer Science – Information Systems**
-South Asian University (SAU), New Delhi, India.
+**Master of Computer Science – Information Systems**  
+South Asian University (SAU), New Delhi, India
 
-**Bachelor of Computer Science – Information Systems**
-Kabul University, Faculty of Computer Science, Kabul, Afghanistan.
+**Bachelor of Computer Science – Information Systems**  
+Kabul University, Faculty of Computer Science, Kabul, Afghanistan
 
 ---
 
-## 📬 Contact & Collaboration
+## 📊 GitHub Statistics
 
-- 💼 LinkedIn: [Mojeeburahman Rahmani](https://www.linkedin.com/in/mojeeburahman-rahmani-792030429/)
-- 🐙 GitHub: [mojeeburahmanwardak-beep](https://github.com/mojeeburahmanwardak-beep)
-- 📧 Email: [mojeeburahman.wardak@gmail.com](mailto\:mojeeburahman.wardak@gmail.com)
-- 🌐 Company: [Sultani Software Development & IT Solutions](https://www.sultanitechsolutions.com/)
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mojeeburahmanwardak-beep&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mojeeburahmanwardak-beep&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<strong>Sultani Software Development & IT Solutions\</strong>   \<br/>   \<i>Turning Ideas into Digital Solutions.\</i> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mojeeburahmanwardak-beep&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 🤝 Let's Build Something Together!
+
+Are you looking for a reliable software development partner or need a custom IT solution for your business?
+
+**Sultani Software Development & IT Solutions** is ready to help you turn your ideas into practical digital solutions.
+
+For project inquiries, service requests, or business cooperation, please contact us:
+
+<p align="center">
+  <a href="mailto:mojeeburahman.wardak@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Us-Contact_Our_Company-red?style=for-the-badge&logo=gmail" alt="Email Our Company" />
+  </a>
+</p>
+
+<p align="center">
+  📧 **Email:** mojeeburahman.wardak@gmail.com
+
+  📞 **Phone:** 0772817933 | 0787880294
+
+  🌐 **Website:** https://www.sultanitechsolutions.com/
+</p>
+
+<p align="center">
+  <strong>Sultani Software Development & IT Solutions</strong><br/>
+  Turning Ideas into Digital Solutions.
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
